@@ -1,3 +1,156 @@
+# Problem Statement
+
+The current system for hostel management is very
+cumbersome and lacks digitization in the age where
+everything is becoming easy and controllable via
+digital means, like smartphones. This leaves a huge
+space for automation.
+
+The main concern for the current mechanical hostel
+management method is that there exists no proper and
+efficient management system for the owners.
+
+Additionally, there is inefficient or in worst cases,
+no communication between the owner of the hostel and
+the hostelers. This involves lack of communication of
+student problems to the owners, communication of hostel
+notices to students, communication of absences of students
+to the hostel owners.
+
+Additionally, there's a problem regarding payment tracking
+problems for the hostel owners. Hostel owners have no digital
+means for tracking who has payments for the month coming up.
+They also have no way of knowing who has already paid, or has
+yet to pay rents for the current month
+
+These problems grow rapidly as the number of students in the
+hostel increases, and as the time of their stay increases,
+or the frequency of their stay increases, this makes it
+increasingly difficult for the hostel owners to manage
+their hostelers. This poses a real problem that needs solving.
+
+# Purpose / Objectives of the project
+
+The objective is to identify and address the key challenges
+associated with hostel management systems, online or offline,
+that exist.
+
+To achieve this objective, the project will focus on the
+following goals:
+
+- Enhancing the process of enrollment of students into the hostel.
+- Proper and efficient technical management of the hostel .
+- Ensuring easy communication between the hostel and hostelers.
+- Track the payments of students
+
+By achieving these goals, the project aims to make the online
+hostel management system more viable for the hostel, over the
+traditional and mechanical system.
+
+# What Exists? (Current Scenario)
+
+Currently, *Hue Hostel* operates without a **Hostel Management System (HMS)**,
+relying entirely on manual and paper-based processes. This traditional
+approach leads to several inefficiencies:
+
+- time consuming operations
+- communication gaps
+- Financial mismanagement
+
+# Literature Reviews:
+
+The **Hostel Management System (HMS)** for *Hue Hostel* is designed to
+address critical operational inefficiencies by integrating 
+**digital enrollment, communication, and payment tracking** into
+a centralized platform.The scope includes:
+
+## Scopes of the HMS
+
+### Enhanced Student Enrollment Process
+
+- **_Automated Room Allocation:_** Rule-based system for assigning rooms (e.g., by gender,
+  year of study, or special requests).
+- **_Real-Time Availability Tracking:_** Dashboard showing occupied/vacant rooms
+  to prevent overbooking.
+
+### Efficient Technical Management of Hostel Operations
+
+- **_Maintenance Request System:_** Ticketing platform for students to report
+  hostel issues with status tracking.
+- **_Inventory & Asset Management:_** Log for hostel resources
+  (beds, furniture, appliances) with maintenance schedules.
+
+## Limitations of the HMS
+
+While the HMS offers significant benefits, certain constraints may affect its
+implementation and effectiveness:
+
+**Feature Overload Risk**
+
+- If the system has too many complex features, basic users (e.g., hostel staff)
+  may struggle to understand it.
+
+**Financial Constraints**
+
+- Development & maintenance costs may be high for small hostels with limited budgets.
+
+- Recurring expenses (e.g., SMS alerts, cloud hosting) add to operational costs.
+
+**Security Risks**
+
+- Cybersecurity and physical security risks.
+
+## How it Will be Implemented?
+
+The Hostel Management System will be developed using an 
+**Iterative Waterfall Model**, combining the structured
+phases of traditional waterfall with iterative feedback loops.
+This allows for incremental improvements while maintaining clear milestones.
+
+Following are the phases in brief:
+
+### Phase 1: Requirements Gathering & Analysis
+
+- Conduct stakeholder interviews (warden, staff, students)
+- Document functional requirements and non-functional requirements:
+  **Feedback Loop**: Present requirements to stakeholders for validation
+
+### Phase 2: System Design
+
+- **Architectural design:**
+  - Process Model (Lvl 0,1,2 DFDs)
+  - Logic Model (Decision table)
+  - ER Model
+- **UI/UX wire framing:**
+  - Admin dashboard
+  - Student portal
+    **Feedback Loop**: Design review with hostel administration
+
+### Phase 3: System Implementation
+
+- **Priority modules implementation:**
+  - Student registration system
+  - Basic room allocation
+  - Admin authentication
+- **Database implementation**
+  **Feedback Loop**: Show the system to a small group of users first to get
+  their opinions
+
+### Phase 4: Testing & Evaluation
+
+- Unit testing of implemented modules
+- Integration testing of core workflow
+- System testing of authentication system
+  **Feedback Loop**: Collect performance metrics & user feedback
+
+### Phase 5: Deployment & Maintenance
+
+- Comprehensive system testing
+- Refine UI based on feedback
+- Optimize database performance
+- System and User Documentation
+  **Feedback Loop**: Post-deployment support & system tweaks
+
 # BPP(BASELINE PROJECT PLAN)
 
 **_Project Name:_** Hostel Management System
