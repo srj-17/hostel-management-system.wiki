@@ -233,7 +233,7 @@ The system will feature:
 - Attendance Tracking Module:
   Logs student attendance and monitors in/out entries.
 
-### Feasibility Assessment
+## Feasibility Assessment
 
 1. Technical Feasibility:
    The system can be developed using technologies JavaScript with frameworks such as Node.js. The database may use MySQL or PostgreSQL for scalability. Various other tools are used for additional support systems.

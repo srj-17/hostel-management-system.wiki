@@ -1,5 +1,64 @@
 # Feasibility Analysis
 
+## Functional And Non-Functional requirements of the system
+
+### Functional requirements:
+
+1. Student registration: the system should allow the hostel staff to
+   register students when they are enrolled into the hostel with details
+   such as name, email, phone number and so on.
+2. Browse and allocate accommodation: the hostel staff should be able to
+   browse the available beds and allocate them to appropriate students after
+   their registration. The staff should be able to see the beds which are
+   allocated and which students they are allocated to as well as allow them
+   to allocate the beds to new students when they arrive into the hostel.
+3. Payment service: the hostel management system should allow the students
+   which have paid their fees for that month to be registered into the system
+   so that the staff may view that information for use at a later point in time.
+   It should also allow the staff to see all the details of any student regarding
+   the payment. however the system only allows for resisting the details of the
+   payment and not allow for the full payment through the app itself.
+4. Attendance management: as with the payment system the hostel management
+   system should also all of the students attendance to be viewed on the webpage.
+   Similarly the staff should be able to directly manipulate the attendance of
+   each student everyday through the application. It should also be able to
+   view the summary of attendances such as overall attendance summary of the
+   student the attendance of all the students in the hostel for that day and so on.
+
+### Non functional requirements:
+
+- performance: the system should have a fast and responsive interface
+  ensuring minimal delays in loading pages searching for accommodations
+  and making bookings. It should be able to process large amounts of
+  information through the database regarding the stored students the
+  attendances and their payments.
+- availability: the hostel management system should be as error free as
+  possible and should be available for use for the hostel staff when they
+  require to do so.
+- reliability: as said in the above point about availability the hostel
+  management system should be as free of bugs and system crisis it should have
+  mechanism in place for error handling graceful degradation and efficient
+  recovery in case of failures.
+- usability: the hostel management system should be usable with user
+  friendly interfaces easy navigation and registering processes.
+- consistency: the system should be consistent across devices and should
+  have a consistent interface.
+- scalability: the system should be scale level meaning it should remain
+  usable as the amount of students and beds in the hostel grows.
+
+Due to limited time available for creating the entire system some parts
+of the requirements have been compromised and not considered.
+One of the major things that have not been considered is security as we
+deemed did not necessary because the system was created for only one
+user which is the hostel owner. Further more due to complications
+regarding the registration of students, the timing of the arrivals
+and the records of that information, assumption has been made about
+the registration only happening on the first day of the month regardless
+of in the student arrives in the hostel. The payment also has been
+deemed to be verified under mutual trust as creating a system that
+included the verification of payment seemed fairy complex for our
+time constants.
+
 ## Schedule feasibility
 
 ![gantt chart for the project](./assets/gantt_chart.png)
