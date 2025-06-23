@@ -1,8 +1,6 @@
-# Feasibility Analysis
+# Functional And Non-Functional requirements of the system
 
-## Functional And Non-Functional requirements of the system
-
-### Functional requirements:
+## Functional requirements:
 
 1. Student registration: the system should allow the hostel staff to
    register students when they are enrolled into the hostel with details
@@ -25,7 +23,7 @@
    view the summary of attendances such as overall attendance summary of the
    student the attendance of all the students in the hostel for that day and so on.
 
-### Non functional requirements:
+## Non functional requirements:
 
 - performance: the system should have a fast and responsive interface
   ensuring minimal delays in loading pages searching for accommodations
@@ -58,6 +56,8 @@ of in the student arrives in the hostel. The payment also has been
 deemed to be verified under mutual trust as creating a system that
 included the verification of payment seemed fairy complex for our
 time constants.
+
+# Feasibility Analysis
 
 ## Schedule feasibility
 
